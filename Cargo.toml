@@ -1,0 +1,10 @@
+[package]
+name = "andary-clock"
+version = "0.1.0"
+edition = "2021"
+description = "Đồng hồ TUI với đếm giờ và Pomodoro"
+
+[dependencies]
+ratatui   = "0.29"
+crossterm = "0.28"
+chrono = "0.4"
